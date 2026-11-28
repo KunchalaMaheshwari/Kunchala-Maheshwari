@@ -1,45 +1,70 @@
-# 💫 About Me:
-👋 Hi, I'm Maheshwari!<br><br>🎓 B.Tech CSE (Data Science) Student | 2023–2027<br><br>💻 Interested in Data Analytics, Software Development & Web Technologies.<br><br>🛠️ Skills: Python | Java | SQL | MySQL | HTML | CSS | Excel | Power BI | Git & GitHub<br><br>📊 Exploring Data Analytics, Data Visualization and real-world projects.<br><br>🌱 Currently learning new technologies and improving my problem-solving and programming skills.<br><br>🚀 Passionate about learning, building projects and growing as a software professional.<br><br>📍 Hyderabad, India
 
+# 💫 About Me
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=KunchalaMaheshwari&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=KunchalaMaheshwari&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=KunchalaMaheshwari&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+👋 Hi, I'm Maheshwari!
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=KunchalaMaheshwari&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+🎓 B.Tech Computer Science & Engineering (Data Science) Student | 2023–2027
+
+💻 Interested in Data Analytics, Software Development and Web Technologies.
+
+📊 Exploring Data Analytics, Data Visualization and real-world projects.
+
+🌱 Currently improving my programming, analytical and problem-solving skills.
+
+🚀 Passionate about learning new technologies and building practical projects.
+
+📍 Hyderabad, India
 
 ---
-[![](https://komarev.com/ghpvc/?username=KunchalaMaheshwari&icon=0&color=0)](https://visitcount.itsvg.in)
 
+# 💻 Tech Stack
 
-## 🛠️ Technical Skills
-- Python
-- Java
-- SQL & MySQL
-- HTML & CSS
-- Excel
-- Power BI
-- Git & GitHub
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-## 📊 GitHub Stats
+---
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=dark&include_all_commits=true)
+# 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=KunchalaMaheshwari&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true)
 
 ## 💻 Most Used Languages
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=dark)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=KunchalaMaheshwari&layout=compact&theme=radical&hide_border=true)
 
-## 🔥 GitHub Streak
+## 🔥 GitHub Contribution Streak
 
-![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=dark)
+![GitHub Streak](https://streak-stats.demolab.com/?user=KunchalaMaheshwari&theme=radical&hide_border=true)
 
-## 📫 Connect With Me
-- LinkedIn: https://www.linkedin.com/in/kunchalamaheshwari
-- Email: kunchalamaheshwari6@gmail.com
+---
 
+# 🏆 GitHub Trophies
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=KunchalaMaheshwari&theme=radical&no-frame=true&no-bg=true&margin-w=4)
+
+---
+
+# 👀 Profile Visitors
+
+![Profile Views](https://komarev.com/ghpvc/?username=KunchalaMaheshwari&label=Profile%20Views&color=bf91f3&style=flat)
+
+---
+
+# 📫 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/kunchalamaheshwari)
+
+[![Gmail](https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kunchalamaheshwari6@gmail.com)
+
+---
+
+⭐ Thanks for visiting my GitHub profile!
